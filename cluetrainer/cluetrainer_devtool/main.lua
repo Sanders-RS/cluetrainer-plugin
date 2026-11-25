@@ -25,6 +25,10 @@ local main = {
 
         window = opened
       end
+
+      if payload.gameKey == GameKey.F5 then
+          ExecuteConsoleCommand("prl cluetrainer")
+      end
     end)
 
     zyklib.lifecycle.shutdown_event:subscribe(closeWindow)
