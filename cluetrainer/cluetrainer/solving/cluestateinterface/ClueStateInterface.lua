@@ -67,7 +67,7 @@ function ClueStateInterface.new()
   ---@type zyklib.reactive.Event<ct.AugmentedMethod<Method>?, nil>
   self.method_selected = zyklib.reactive.Event.new()
 
-  self.window = prettyui.Panel.new(ui.Interfaces:GetComponent(id.Component.TOPLEVEL_V2__PLUGIN_BUILD_LAYER_TOP),
+  self.window = prettyui.Panel.new(ui.Interfaces:GetComponent(id.Component.TOPLEVEL_V2__TELEMETRY_OVERLAY_LAYER),
     geometry:apply({
       title = "Clue Trainer",
       x = -WINDOW_WIDTH // 2,

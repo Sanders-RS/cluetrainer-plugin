@@ -108,6 +108,7 @@ local patches = { {
       item "Fixed detection of an easy clue in Falador.",
       item "Fixed another issue with a scan decision point being unreachable in the Lumbridge caves scan.",
       item "For emote clues, the required items and emotes are now displayed in the clue info panel.",
+      item "Changed the parent interface of Clue Trainer interfaces so that they now appear on top of other UI windows, but below dialogs and modals such as puzzle interfaces.",
     },
   },
 }
